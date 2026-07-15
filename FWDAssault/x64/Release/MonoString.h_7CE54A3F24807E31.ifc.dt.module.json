@@ -1,0 +1,22 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "x64\\Release\\MonoString.obj",
+            "outputs": [
+                "x64\\Release\\MonoString.h_7CE54A3F24807E31.ifc.dt.module.json",
+                "x64\\Release\\MonoString.h_7CE54A3F24807E31.ifc.dt.d.json",
+                "x64\\Release\\MonoString.h.ifc"
+            ],
+            "provides": [
+                {
+                    "logical-name": "D:\\Websites\\FWDAssault\\FWDAssault\\il2cpp\\MonoString.h",
+                    "source-path": "d:\\websites\\fwdassault\\fwdassault\\il2cpp\\monostring.h",
+                    "lookup-method": "absolute"
+                }
+            ],
+            "requires": []
+        }
+    ]
+}
