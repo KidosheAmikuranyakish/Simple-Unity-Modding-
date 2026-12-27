@@ -245,7 +245,7 @@ void Cheat::CreateRedenring()
         if (show)
         {
             ImGui::SetNextWindowSize(ImVec2(500, 500));
-            ImGui::Begin("Marcus Antoninus Mod Menu (VIP)", nullptr, flags);
+            ImGui::Begin("MENU", nullptr, flags);
             if (ImGui::Button(" EXIT / QUIT / UNLOAD ")) {
                 exit(-1);
             }
